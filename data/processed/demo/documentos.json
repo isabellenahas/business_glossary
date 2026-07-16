@@ -1,0 +1,90 @@
+[
+  {
+    "id": "DOC-0001",
+    "processoId": "PRC-FIN-0001",
+    "tipo": "SIPOC",
+    "nome": "SIPOC - Formalizar Contrato",
+    "descricao": "Mapa SIPOC do processo de formalização.",
+    "versao": "0.1",
+    "status": "Rascunho",
+    "dataPublicacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "linkOficial": null,
+    "linkVisual": null,
+    "formatoFonte": "Não se aplica",
+    "formatoVisual": "Não se aplica",
+    "confidencialidade": "Interno",
+    "owner": {
+      "id": "CAR-010",
+      "nome": "Coordenador de Processos"
+    },
+    "ativo": true,
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+  },
+  {
+    "id": "DOC-0002",
+    "processoId": "PRC-FIN-0001",
+    "tipo": "POP",
+    "nome": "POP - Formalizar Contrato",
+    "descricao": "Procedimento operacional padrão do processo.",
+    "versao": "0.1",
+    "status": "Rascunho",
+    "dataPublicacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "linkOficial": null,
+    "linkVisual": null,
+    "formatoFonte": "Não se aplica",
+    "formatoVisual": "Não se aplica",
+    "confidencialidade": "Interno",
+    "owner": {
+      "id": "CAR-010",
+      "nome": "Coordenador de Processos"
+    },
+    "ativo": true,
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+  },
+  {
+    "id": "DOC-0003",
+    "processoId": "PRC-NEG-0001",
+    "tipo": "RACI",
+    "nome": "RACI - Kick Off de Projeto",
+    "descricao": "Matriz de responsabilidades do Kick Off.",
+    "versao": "0.1",
+    "status": "Rascunho",
+    "dataPublicacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "linkOficial": null,
+    "linkVisual": null,
+    "formatoFonte": "Não se aplica",
+    "formatoVisual": "Não se aplica",
+    "confidencialidade": "Interno",
+    "owner": {
+      "id": "CAR-010",
+      "nome": "Coordenador de Processos"
+    },
+    "ativo": true,
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+  },
+  {
+    "id": "DOC-0004",
+    "processoId": "PRC-NEG-0003",
+    "tipo": "POP",
+    "nome": "POP - Close Out",
+    "descricao": "Procedimento operacional padrão de encerramento.",
+    "versao": "0.1",
+    "status": "Rascunho",
+    "dataPublicacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "linkOficial": null,
+    "linkVisual": null,
+    "formatoFonte": "Não se aplica",
+    "formatoVisual": "Não se aplica",
+    "confidencialidade": "Interno",
+    "owner": {
+      "id": "CAR-010",
+      "nome": "Coordenador de Processos"
+    },
+    "ativo": true,
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+  }
+]

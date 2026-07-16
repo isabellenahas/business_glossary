@@ -1,0 +1,128 @@
+[
+  {
+    "idCargo": "CAR-001",
+    "nomeCargo": "Gerente Comercial",
+    "nomeCurto": "Ger. Comercial",
+    "idArea": "ARE-COM",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-002",
+    "nomeCargo": "Head de Customer Experience",
+    "nomeCurto": "Head CX",
+    "idArea": "ARE-CX",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-003",
+    "nomeCargo": "Gerente de Service Delivery",
+    "nomeCurto": "Ger. Service Delivery",
+    "idArea": "ARE-SD",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-004",
+    "nomeCargo": "Coordenador de PMO",
+    "nomeCurto": "Coord. PMO",
+    "idArea": "ARE-PMO",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-005",
+    "nomeCargo": "Gerente Financeiro",
+    "nomeCurto": "Ger. Financeiro",
+    "idArea": "ARE-FIN",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-006",
+    "nomeCargo": "Gerente Jurídico",
+    "nomeCurto": "Ger. Jurídico",
+    "idArea": "ARE-JUR",
+    "tipoResponsabilidade": "Aprovador",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-007",
+    "nomeCargo": "Gerente de RH",
+    "nomeCurto": "Ger. RH",
+    "idArea": "ARE-RH",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-008",
+    "nomeCargo": "Analista de Departamento Pessoal",
+    "nomeCurto": "Analista DP",
+    "idArea": "ARE-DP",
+    "tipoResponsabilidade": "Especialista",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-009",
+    "nomeCargo": "Coordenador de Dados e BI",
+    "nomeCurto": "Coord. Dados e BI",
+    "idArea": "ARE-BI",
+    "tipoResponsabilidade": "Administrador do BG",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-010",
+    "nomeCargo": "Coordenador de Processos",
+    "nomeCurto": "Coord. Processos",
+    "idArea": "ARE-PRO",
+    "tipoResponsabilidade": "Revisor",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-011",
+    "nomeCargo": "Gerente de Tecnologia",
+    "nomeCurto": "Ger. Tecnologia",
+    "idArea": "ARE-TEC",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-012",
+    "nomeCargo": "Gerente de Segurança",
+    "nomeCurto": "Ger. Segurança",
+    "idArea": "ARE-SEG",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-013",
+    "nomeCargo": "Gerente de Operações",
+    "nomeCurto": "Ger. Operações",
+    "idArea": "ARE-OPS",
+    "tipoResponsabilidade": "Owner",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  },
+  {
+    "idCargo": "CAR-014",
+    "nomeCargo": "Diretor Comercial",
+    "nomeCurto": "Dir. Comercial",
+    "idArea": "ARE-COM",
+    "tipoResponsabilidade": "Aprovador",
+    "ativo": "Sim",
+    "observacoes": "Owner = cargo, nunca pessoa nominal."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "contractVersion": "1.0.0",
+  "generatedAt": "2026-07-16T16:31:36+00:00",
+  "sourceFile": "01_BG_Cadastro_Mestre (2).xlsx",
+  "demoMode": true,
+  "publicationRule": "demo: todos os exemplos; produção: Publicar=Sim e Nivel_Confidencialidade=Público",
+  "counts": {
+    "conceitos": 13,
+    "processos": 5,
+    "dominios": 6,
+    "jornadas": 6
+  },
+  "files": [
+    "areas.json",
+    "cargos.json",
+    "categorias.json",
+    "conceitos.json",
+    "documentos.json",
+    "dominios.json",
+    "indicadores.json",
+    "jornadas.json",
+    "processos.json",
+    "relacionamentos.json",
+    "search-index.json",
+    "sistemas.json"
+  ]
+}

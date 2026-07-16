@@ -1,0 +1,750 @@
+[
+  {
+    "id": "PRC-FIN-0001",
+    "nome": "Formalizar contrato",
+    "nomeCurto": "Formalizar Contrato",
+    "objetivo": "Garantir a formalização jurídica e comercial do contrato com o cliente.",
+    "escopo": "Da confirmação da venda até a assinatura do contrato.",
+    "eventoInicio": "Negócio ganho confirmado",
+    "eventoTermino": "Contrato assinado",
+    "entradas": [
+      "Proposta comercial aprovada"
+    ],
+    "saidas": [
+      "Contrato assinado"
+    ],
+    "clienteProcesso": "Cliente contratante",
+    "fornecedorProcesso": "Comercial",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoria": {
+      "id": "CAT-FIN-010",
+      "nome": "Gestão Contratual"
+    },
+    "areaResponsavel": {
+      "id": "ARE-JUR",
+      "nome": "Jurídico"
+    },
+    "cargoOwner": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "areasParticipantesResumo": [
+      "Comercial",
+      "Jurídico",
+      "Financeiro"
+    ],
+    "sistemasResumo": [
+      "CRM",
+      "ERP"
+    ],
+    "politicasAplicaveis": [
+      "A CONFIRMAR"
+    ],
+    "indicadoresResumo": [
+      "A CONFIRMAR"
+    ],
+    "riscosResumo": [
+      "A CONFIRMAR"
+    ],
+    "controlesResumo": [
+      "A CONFIRMAR"
+    ],
+    "sla": {
+      "prazo": 5,
+      "unidade": "Dias úteis"
+    },
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "linkDocumentoOficial": null,
+    "artefatos": {
+      "sipoc": false,
+      "asIs": false,
+      "toBe": false,
+      "raci": false,
+      "pop": false,
+      "bg": true,
+      "naoAplicaveis": [
+        "SIPOC",
+        "AS IS",
+        "TO BE",
+        "RACI",
+        "POP"
+      ],
+      "justificativaNaoAplicavel": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — artefatos ainda não elaborados no MVP"
+    },
+    "confidencialidade": "Interno",
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "SEM SIPOC",
+      "SEM AS IS",
+      "SEM TO BE",
+      "SEM RACI",
+      "SEM POP",
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "observacoes": null,
+    "conceitosRelacionados": [
+      {
+        "id": "BG-FIN-0001",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Marca o início da vigência formalizada no processo."
+      },
+      {
+        "id": "BG-FIN-0004",
+        "tipoUso": "Regra",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 2,
+        "descricao": "Define o tipo de faturamento a ser configurado."
+      },
+      {
+        "id": "BG-FIN-0005",
+        "tipoUso": "Regra",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 3,
+        "descricao": "Define o tipo de faturamento a ser configurado."
+      },
+      {
+        "id": "BG-CLI-0002",
+        "tipoUso": "Referência",
+        "obrigatoriedade": "Opcional",
+        "ordem": 4,
+        "descricao": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — POC pode anteceder a formalização."
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-COM",
+        "nome": "Comercial",
+        "papelRaci": "Responsável",
+        "etapa": "Elaboração de proposta"
+      },
+      {
+        "id": "ARE-JUR",
+        "nome": "Jurídico",
+        "papelRaci": "Aprovador",
+        "etapa": "Revisão contratual"
+      },
+      {
+        "id": "ARE-FIN",
+        "nome": "Financeiro",
+        "papelRaci": "Consultado",
+        "etapa": "Condições de faturamento"
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0001",
+        "nome": "CRM",
+        "papel": "Origem da oportunidade",
+        "etapa": "Elaboração de proposta"
+      },
+      {
+        "id": "SIS-0002",
+        "nome": "ERP",
+        "papel": "Registro do contrato",
+        "etapa": "Formalização"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC-0001",
+        "processoId": "PRC-FIN-0001",
+        "tipo": "SIPOC",
+        "nome": "SIPOC - Formalizar Contrato",
+        "descricao": "Mapa SIPOC do processo de formalização.",
+        "versao": "0.1",
+        "status": "Rascunho",
+        "dataPublicacao": "16/07/2026",
+        "dataUltimaRevisao": "16/07/2026",
+        "linkOficial": null,
+        "linkVisual": null,
+        "formatoFonte": "Não se aplica",
+        "formatoVisual": "Não se aplica",
+        "confidencialidade": "Interno",
+        "owner": {
+          "id": "CAR-010",
+          "nome": "Coordenador de Processos"
+        },
+        "ativo": true,
+        "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+      },
+      {
+        "id": "DOC-0002",
+        "processoId": "PRC-FIN-0001",
+        "tipo": "POP",
+        "nome": "POP - Formalizar Contrato",
+        "descricao": "Procedimento operacional padrão do processo.",
+        "versao": "0.1",
+        "status": "Rascunho",
+        "dataPublicacao": "16/07/2026",
+        "dataUltimaRevisao": "16/07/2026",
+        "linkOficial": null,
+        "linkVisual": null,
+        "formatoFonte": "Não se aplica",
+        "formatoVisual": "Não se aplica",
+        "confidencialidade": "Interno",
+        "owner": {
+          "id": "CAR-010",
+          "nome": "Coordenador de Processos"
+        },
+        "ativo": true,
+        "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+      }
+    ],
+    "jornadas": [
+      "JOR-001"
+    ]
+  },
+  {
+    "id": "PRC-NEG-0001",
+    "nome": "Realizar Kick Off de projeto",
+    "nomeCurto": "Kick Off de Projeto",
+    "objetivo": "Iniciar formalmente o projeto alinhando expectativas e escopo.",
+    "escopo": "Do contrato assinado até a reunião de abertura do projeto.",
+    "eventoInicio": "Contrato assinado",
+    "eventoTermino": "Projeto iniciado formalmente",
+    "entradas": [
+      "Contrato assinado"
+    ],
+    "saidas": [
+      "Ata de Kick Off"
+    ],
+    "clienteProcesso": "Cliente contratante",
+    "fornecedorProcesso": "PMO",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoria": {
+      "id": "CAT-NEG-010",
+      "nome": "Projetos e Serviços"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "areasParticipantesResumo": [
+      "PMO",
+      "Service Delivery"
+    ],
+    "sistemasResumo": [
+      "Gestão de Projetos"
+    ],
+    "politicasAplicaveis": [
+      "A CONFIRMAR"
+    ],
+    "indicadoresResumo": [
+      "A CONFIRMAR"
+    ],
+    "riscosResumo": [
+      "A CONFIRMAR"
+    ],
+    "controlesResumo": [
+      "A CONFIRMAR"
+    ],
+    "sla": {
+      "prazo": 3,
+      "unidade": "Dias úteis"
+    },
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "linkDocumentoOficial": null,
+    "artefatos": {
+      "sipoc": false,
+      "asIs": false,
+      "toBe": false,
+      "raci": false,
+      "pop": false,
+      "bg": true,
+      "naoAplicaveis": [
+        "SIPOC",
+        "AS IS",
+        "TO BE",
+        "RACI",
+        "POP"
+      ],
+      "justificativaNaoAplicavel": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — artefatos ainda não elaborados no MVP"
+    },
+    "confidencialidade": "Interno",
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "SEM SIPOC",
+      "SEM AS IS",
+      "SEM TO BE",
+      "SEM RACI",
+      "SEM POP",
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "observacoes": null,
+    "conceitosRelacionados": [
+      {
+        "id": "BG-NEG-0004",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Marco de abertura formal do projeto."
+      },
+      {
+        "id": "BG-NEG-0001",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 2,
+        "descricao": "Data que referencia o início do projeto."
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papelRaci": "Responsável",
+        "etapa": "Condução do Kick Off"
+      },
+      {
+        "id": "ARE-SD",
+        "nome": "Service Delivery",
+        "papelRaci": "Participante",
+        "etapa": "Apoio operacional"
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0004",
+        "nome": "Ferramenta de Gestão de Projetos",
+        "papel": "Abertura do projeto",
+        "etapa": "Kick Off"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC-0003",
+        "processoId": "PRC-NEG-0001",
+        "tipo": "RACI",
+        "nome": "RACI - Kick Off de Projeto",
+        "descricao": "Matriz de responsabilidades do Kick Off.",
+        "versao": "0.1",
+        "status": "Rascunho",
+        "dataPublicacao": "16/07/2026",
+        "dataUltimaRevisao": "16/07/2026",
+        "linkOficial": null,
+        "linkVisual": null,
+        "formatoFonte": "Não se aplica",
+        "formatoVisual": "Não se aplica",
+        "confidencialidade": "Interno",
+        "owner": {
+          "id": "CAR-010",
+          "nome": "Coordenador de Processos"
+        },
+        "ativo": true,
+        "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+      }
+    ],
+    "jornadas": []
+  },
+  {
+    "id": "PRC-NEG-0002",
+    "nome": "Executar projeto pontual",
+    "nomeCurto": "Execução Projeto Pontual",
+    "objetivo": "Executar o escopo definido de um projeto de natureza pontual.",
+    "escopo": "Do Kick Off até a entrega final do escopo.",
+    "eventoInicio": "Kick Off realizado",
+    "eventoTermino": "Escopo entregue",
+    "entradas": [
+      "Projeto iniciado"
+    ],
+    "saidas": [
+      "Entrega aceita pelo cliente"
+    ],
+    "clienteProcesso": "Cliente contratante",
+    "fornecedorProcesso": "Service Delivery",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoria": {
+      "id": "CAT-NEG-010",
+      "nome": "Projetos e Serviços"
+    },
+    "areaResponsavel": {
+      "id": "ARE-SD",
+      "nome": "Service Delivery"
+    },
+    "cargoOwner": {
+      "id": "CAR-003",
+      "nome": "Gerente de Service Delivery"
+    },
+    "areasParticipantesResumo": [
+      "Service Delivery",
+      "PMO"
+    ],
+    "sistemasResumo": [
+      "Gestão de Projetos",
+      "Ticketing"
+    ],
+    "politicasAplicaveis": [
+      "A CONFIRMAR"
+    ],
+    "indicadoresResumo": [
+      "A CONFIRMAR"
+    ],
+    "riscosResumo": [
+      "A CONFIRMAR"
+    ],
+    "controlesResumo": [
+      "A CONFIRMAR"
+    ],
+    "sla": {
+      "prazo": 60,
+      "unidade": "Dias corridos"
+    },
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "linkDocumentoOficial": null,
+    "artefatos": {
+      "sipoc": false,
+      "asIs": false,
+      "toBe": false,
+      "raci": false,
+      "pop": false,
+      "bg": true,
+      "naoAplicaveis": [
+        "SIPOC",
+        "AS IS",
+        "TO BE",
+        "RACI",
+        "POP"
+      ],
+      "justificativaNaoAplicavel": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — artefatos ainda não elaborados no MVP"
+    },
+    "confidencialidade": "Interno",
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "SEM SIPOC",
+      "SEM AS IS",
+      "SEM TO BE",
+      "SEM RACI",
+      "SEM POP",
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "observacoes": null,
+    "conceitosRelacionados": [
+      {
+        "id": "BG-NEG-0002",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Data que referencia o término da execução."
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-SD",
+        "nome": "Service Delivery",
+        "papelRaci": "Responsável",
+        "etapa": "Execução do escopo"
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0004",
+        "nome": "Ferramenta de Gestão de Projetos",
+        "papel": "Acompanhamento",
+        "etapa": "Execução"
+      },
+      {
+        "id": "SIS-0006",
+        "nome": "Sistema de Ticketing",
+        "papel": "Registro de chamados",
+        "etapa": "Execução"
+      }
+    ],
+    "documentos": [],
+    "jornadas": []
+  },
+  {
+    "id": "PRC-NEG-0003",
+    "nome": "Realizar Close Out",
+    "nomeCurto": "Close Out",
+    "objetivo": "Encerrar formalmente o projeto ou serviço prestado.",
+    "escopo": "Da entrega final até o registro do encerramento.",
+    "eventoInicio": "Escopo entregue",
+    "eventoTermino": "Projeto encerrado formalmente",
+    "entradas": [
+      "Entrega aceita pelo cliente"
+    ],
+    "saidas": [
+      "Registro de encerramento"
+    ],
+    "clienteProcesso": "Cliente contratante",
+    "fornecedorProcesso": "PMO",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoria": {
+      "id": "CAT-NEG-020",
+      "nome": "Encerramento"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "areasParticipantesResumo": [
+      "PMO",
+      "Service Delivery",
+      "Financeiro"
+    ],
+    "sistemasResumo": [
+      "Gestão de Projetos"
+    ],
+    "politicasAplicaveis": [
+      "A CONFIRMAR"
+    ],
+    "indicadoresResumo": [
+      "A CONFIRMAR"
+    ],
+    "riscosResumo": [
+      "A CONFIRMAR"
+    ],
+    "controlesResumo": [
+      "A CONFIRMAR"
+    ],
+    "sla": {
+      "prazo": 5,
+      "unidade": "Dias úteis"
+    },
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "linkDocumentoOficial": null,
+    "artefatos": {
+      "sipoc": false,
+      "asIs": false,
+      "toBe": false,
+      "raci": false,
+      "pop": false,
+      "bg": true,
+      "naoAplicaveis": [
+        "SIPOC",
+        "AS IS",
+        "TO BE",
+        "RACI",
+        "POP"
+      ],
+      "justificativaNaoAplicavel": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — artefatos ainda não elaborados no MVP"
+    },
+    "confidencialidade": "Interno",
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "SEM SIPOC",
+      "SEM AS IS",
+      "SEM TO BE",
+      "SEM RACI",
+      "SEM POP",
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "observacoes": null,
+    "conceitosRelacionados": [
+      {
+        "id": "BG-NEG-0005",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Marco de encerramento formal do projeto."
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papelRaci": "Responsável",
+        "etapa": "Encerramento formal"
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0004",
+        "nome": "Ferramenta de Gestão de Projetos",
+        "papel": "Encerramento do projeto",
+        "etapa": "Close Out"
+      }
+    ],
+    "documentos": [
+      {
+        "id": "DOC-0004",
+        "processoId": "PRC-NEG-0003",
+        "tipo": "POP",
+        "nome": "POP - Close Out",
+        "descricao": "Procedimento operacional padrão de encerramento.",
+        "versao": "0.1",
+        "status": "Rascunho",
+        "dataPublicacao": "16/07/2026",
+        "dataUltimaRevisao": "16/07/2026",
+        "linkOficial": null,
+        "linkVisual": null,
+        "formatoFonte": "Não se aplica",
+        "formatoVisual": "Não se aplica",
+        "confidencialidade": "Interno",
+        "owner": {
+          "id": "CAR-010",
+          "nome": "Coordenador de Processos"
+        },
+        "ativo": true,
+        "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt"
+      }
+    ],
+    "jornadas": [
+      "JOR-005"
+    ]
+  },
+  {
+    "id": "PRC-FIN-0002",
+    "nome": "Realizar faturamento",
+    "nomeCurto": "Faturamento",
+    "objetivo": "Emitir e controlar o faturamento dos serviços/produtos contratados.",
+    "escopo": "Do evento de faturamento até a confirmação do recebimento.",
+    "eventoInicio": "Evento de faturamento atingido",
+    "eventoTermino": "Fatura emitida e enviada",
+    "entradas": [
+      "Contrato vigente ou marco de entrega"
+    ],
+    "saidas": [
+      "Fatura enviada ao cliente"
+    ],
+    "clienteProcesso": "Cliente contratante",
+    "fornecedorProcesso": "Financeiro",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoria": {
+      "id": "CAT-FIN-020",
+      "nome": "Faturamento"
+    },
+    "areaResponsavel": {
+      "id": "ARE-FIN",
+      "nome": "Financeiro"
+    },
+    "cargoOwner": {
+      "id": "CAR-005",
+      "nome": "Gerente Financeiro"
+    },
+    "areasParticipantesResumo": [
+      "Financeiro"
+    ],
+    "sistemasResumo": [
+      "ERP",
+      "Plataforma de Faturamento"
+    ],
+    "politicasAplicaveis": [
+      "A CONFIRMAR"
+    ],
+    "indicadoresResumo": [
+      "A CONFIRMAR"
+    ],
+    "riscosResumo": [
+      "A CONFIRMAR"
+    ],
+    "controlesResumo": [
+      "A CONFIRMAR"
+    ],
+    "sla": {
+      "prazo": 3,
+      "unidade": "Dias úteis"
+    },
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "linkDocumentoOficial": null,
+    "artefatos": {
+      "sipoc": false,
+      "asIs": false,
+      "toBe": false,
+      "raci": false,
+      "pop": false,
+      "bg": true,
+      "naoAplicaveis": [
+        "SIPOC",
+        "AS IS",
+        "TO BE",
+        "RACI",
+        "POP"
+      ],
+      "justificativaNaoAplicavel": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — artefatos ainda não elaborados no MVP"
+    },
+    "confidencialidade": "Interno",
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "SEM SIPOC",
+      "SEM AS IS",
+      "SEM TO BE",
+      "SEM RACI",
+      "SEM POP",
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "observacoes": null,
+    "conceitosRelacionados": [
+      {
+        "id": "BG-FIN-0003",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Data que dispara o evento de faturamento."
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-FIN",
+        "nome": "Financeiro",
+        "papelRaci": "Responsável",
+        "etapa": "Emissão da fatura"
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0003",
+        "nome": "Plataforma de Faturamento",
+        "papel": "Emissão de fatura",
+        "etapa": "Faturamento"
+      },
+      {
+        "id": "SIS-0002",
+        "nome": "ERP",
+        "papel": "Registro financeiro",
+        "etapa": "Faturamento"
+      }
+    ],
+    "documentos": [],
+    "jornadas": []
+  }
+]

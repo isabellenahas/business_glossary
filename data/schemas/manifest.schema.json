@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://redbelt.example/schemas/manifest.schema.json",
+  "title": "Manifesto de publicação do BG",
+  "type": "object",
+  "required": ["contractVersion", "generatedAt", "demoMode", "counts", "files"],
+  "properties": {
+    "contractVersion": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "generatedAt": {"type": "string"},
+    "sourceFile": {"type": "string"},
+    "demoMode": {"type": "boolean"},
+    "publicationRule": {"type": "string"},
+    "counts": {
+      "type": "object",
+      "required": ["conceitos", "processos", "dominios", "jornadas"],
+      "properties": {
+        "conceitos": {"type": "integer", "minimum": 0},
+        "processos": {"type": "integer", "minimum": 0},
+        "dominios": {"type": "integer", "minimum": 0},
+        "jornadas": {"type": "integer", "minimum": 0}
+      }
+    },
+    "files": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

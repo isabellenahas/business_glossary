@@ -1,0 +1,742 @@
+{
+  "conceitoProcesso": [
+    {
+      "idRelacao": "REL-0001",
+      "idConceito": "BG-FIN-0001",
+      "idProcesso": "PRC-FIN-0001",
+      "tipoUso": "Evento",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 1,
+      "descricaoRelacao": "Marca o início da vigência formalizada no processo.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idConceito": "BG-FIN-0004",
+      "idProcesso": "PRC-FIN-0001",
+      "tipoUso": "Regra",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 2,
+      "descricaoRelacao": "Define o tipo de faturamento a ser configurado.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idConceito": "BG-FIN-0005",
+      "idProcesso": "PRC-FIN-0001",
+      "tipoUso": "Regra",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 3,
+      "descricaoRelacao": "Define o tipo de faturamento a ser configurado.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idConceito": "BG-CLI-0002",
+      "idProcesso": "PRC-FIN-0001",
+      "tipoUso": "Referência",
+      "obrigatoriedade": "Opcional",
+      "ordemNoProcesso": 4,
+      "descricaoRelacao": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — POC pode anteceder a formalização.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idConceito": "BG-NEG-0004",
+      "idProcesso": "PRC-NEG-0001",
+      "tipoUso": "Evento",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 1,
+      "descricaoRelacao": "Marco de abertura formal do projeto.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idConceito": "BG-NEG-0001",
+      "idProcesso": "PRC-NEG-0001",
+      "tipoUso": "Evento",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 2,
+      "descricaoRelacao": "Data que referencia o início do projeto.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0007",
+      "idConceito": "BG-NEG-0005",
+      "idProcesso": "PRC-NEG-0003",
+      "tipoUso": "Evento",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 1,
+      "descricaoRelacao": "Marco de encerramento formal do projeto.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0008",
+      "idConceito": "BG-NEG-0002",
+      "idProcesso": "PRC-NEG-0002",
+      "tipoUso": "Evento",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 1,
+      "descricaoRelacao": "Data que referencia o término da execução.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    },
+    {
+      "idRelacao": "REL-0009",
+      "idConceito": "BG-FIN-0003",
+      "idProcesso": "PRC-FIN-0002",
+      "tipoUso": "Evento",
+      "obrigatoriedade": "Obrigatório",
+      "ordemNoProcesso": 1,
+      "descricaoRelacao": "Data que dispara o evento de faturamento.",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026",
+      "observacoes": null
+    }
+  ],
+  "conceitoDominio": [
+    {
+      "idRelacao": "REL-0001",
+      "idConceito": "BG-FIN-0001",
+      "idDominio": "DOM-FIN",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idConceito": "BG-FIN-0002",
+      "idDominio": "DOM-FIN",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idConceito": "BG-NEG-0001",
+      "idDominio": "DOM-NEG",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idConceito": "BG-NEG-0002",
+      "idDominio": "DOM-NEG",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idConceito": "BG-FIN-0003",
+      "idDominio": "DOM-FIN",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idConceito": "BG-CLI-0001",
+      "idDominio": "DOM-CLI",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0007",
+      "idConceito": "BG-NEG-0003",
+      "idDominio": "DOM-NEG",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0008",
+      "idConceito": "BG-NEG-0004",
+      "idDominio": "DOM-NEG",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0009",
+      "idConceito": "BG-NEG-0005",
+      "idDominio": "DOM-NEG",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0010",
+      "idConceito": "BG-FIN-0004",
+      "idDominio": "DOM-FIN",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0011",
+      "idConceito": "BG-FIN-0005",
+      "idDominio": "DOM-FIN",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0012",
+      "idConceito": "BG-CLI-0002",
+      "idDominio": "DOM-CLI",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0013",
+      "idConceito": "BG-PES-0001",
+      "idDominio": "DOM-PES",
+      "tipoVinculo": "Principal",
+      "ordemExibicao": 1,
+      "justificativa": "Domínio principal do conceito",
+      "ativo": "Sim"
+    }
+  ],
+  "conceitoArea": [
+    {
+      "idRelacao": "REL-0001",
+      "idConceito": "BG-FIN-0001",
+      "idArea": "ARE-JUR",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idConceito": "BG-FIN-0002",
+      "idArea": "ARE-JUR",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idConceito": "BG-NEG-0001",
+      "idArea": "ARE-PMO",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idConceito": "BG-NEG-0002",
+      "idArea": "ARE-PMO",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idConceito": "BG-FIN-0003",
+      "idArea": "ARE-FIN",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idConceito": "BG-CLI-0001",
+      "idArea": "ARE-COM",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0007",
+      "idConceito": "BG-NEG-0003",
+      "idArea": "ARE-PMO",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0008",
+      "idConceito": "BG-NEG-0004",
+      "idArea": "ARE-PMO",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0009",
+      "idConceito": "BG-NEG-0005",
+      "idArea": "ARE-PMO",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0010",
+      "idConceito": "BG-FIN-0004",
+      "idArea": "ARE-JUR",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0011",
+      "idConceito": "BG-FIN-0005",
+      "idArea": "ARE-JUR",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0012",
+      "idConceito": "BG-CLI-0002",
+      "idArea": "ARE-COM",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0013",
+      "idConceito": "BG-PES-0001",
+      "idArea": "ARE-RH",
+      "papelArea": "Responsável pela definição",
+      "intensidadeUso": "Alta",
+      "observacoes": null,
+      "ativo": "Sim"
+    }
+  ],
+  "conceitoSistema": [
+    {
+      "idRelacao": "REL-0001",
+      "idConceito": "BG-FIN-0001",
+      "idSistema": "SIS-0002",
+      "nomeCampoSistema": "Data_Inicio_Vigencia",
+      "modulo": "Contratos",
+      "tipoRelacao": "Criado no sistema",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idConceito": "BG-FIN-0002",
+      "idSistema": "SIS-0002",
+      "nomeCampoSistema": "Data_Fim_Vigencia",
+      "modulo": "Contratos",
+      "tipoRelacao": "Criado no sistema",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idConceito": "BG-FIN-0003",
+      "idSistema": "SIS-0003",
+      "nomeCampoSistema": "Data_Faturamento",
+      "modulo": "Faturamento",
+      "tipoRelacao": "Calculado no sistema",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idConceito": "BG-CLI-0001",
+      "idSistema": "SIS-0001",
+      "nomeCampoSistema": "Data_Fechamento",
+      "modulo": "Oportunidades",
+      "tipoRelacao": "Criado no sistema",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idConceito": "BG-NEG-0001",
+      "idSistema": "SIS-0004",
+      "nomeCampoSistema": "Data_Inicio",
+      "modulo": "Projetos",
+      "tipoRelacao": "Criado no sistema",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idConceito": "BG-NEG-0002",
+      "idSistema": "SIS-0004",
+      "nomeCampoSistema": "Data_Termino",
+      "modulo": "Projetos",
+      "tipoRelacao": "Criado no sistema",
+      "observacoes": null,
+      "ativo": "Sim"
+    }
+  ],
+  "conceitoIndicador": [
+    {
+      "idRelacao": "REL-0001",
+      "idConceito": "BG-FIN-0004",
+      "idIndicador": "IND-CLI-0001",
+      "papelConceito": "Dimensão",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idConceito": "BG-CLI-0001",
+      "idIndicador": "IND-CLI-0001",
+      "papelConceito": "Componente da fórmula",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idConceito": "BG-FIN-0003",
+      "idIndicador": "IND-FIN-0001",
+      "papelConceito": "Componente da fórmula",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idConceito": "BG-NEG-0002",
+      "idIndicador": "IND-NEG-0001",
+      "papelConceito": "Componente da fórmula",
+      "observacoes": null,
+      "ativo": "Sim"
+    }
+  ],
+  "conceitoConceito": [
+    {
+      "idRelacao": "REL-0001",
+      "idConceitoOrigem": "BG-FIN-0001",
+      "tipoRelacao": "Relacionado a",
+      "idConceitoDestino": "BG-FIN-0002",
+      "descricaoRelacao": "Ambos marcam a vigência do mesmo contrato.",
+      "bidirecional": "Sim",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idConceitoOrigem": "BG-NEG-0004",
+      "tipoRelacao": "Relacionado a",
+      "idConceitoDestino": "BG-NEG-0001",
+      "descricaoRelacao": "Kick Off ocorre no início do projeto.",
+      "bidirecional": "Sim",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idConceitoOrigem": "BG-NEG-0005",
+      "tipoRelacao": "Relacionado a",
+      "idConceitoDestino": "BG-NEG-0002",
+      "descricaoRelacao": "Close Out ocorre no término do projeto.",
+      "bidirecional": "Sim",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idConceitoOrigem": "BG-NEG-0005",
+      "tipoRelacao": "Não confundir com",
+      "idConceitoDestino": "BG-NEG-0003",
+      "descricaoRelacao": "Close Out é o marco; Data de close out é a data em si.",
+      "bidirecional": "Não",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idConceitoOrigem": "BG-FIN-0004",
+      "tipoRelacao": "Não confundir com",
+      "idConceitoDestino": "BG-FIN-0005",
+      "descricaoRelacao": "São tipos de contrato mutuamente distintos.",
+      "bidirecional": "Não",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idConceitoOrigem": "BG-CLI-0002",
+      "tipoRelacao": "Depende de",
+      "idConceitoDestino": "BG-CLI-0001",
+      "descricaoRelacao": "A POC pode anteceder o negócio ganho.",
+      "bidirecional": "Não",
+      "ativo": "Sim",
+      "dataCriacao": "16/07/2026"
+    }
+  ],
+  "processoArea": [
+    {
+      "idRelacao": "REL-0001",
+      "idProcesso": "PRC-FIN-0001",
+      "idArea": "ARE-COM",
+      "papelRACI": "Responsável",
+      "etapaProcesso": "Elaboração de proposta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idProcesso": "PRC-FIN-0001",
+      "idArea": "ARE-JUR",
+      "papelRACI": "Aprovador",
+      "etapaProcesso": "Revisão contratual",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idProcesso": "PRC-FIN-0001",
+      "idArea": "ARE-FIN",
+      "papelRACI": "Consultado",
+      "etapaProcesso": "Condições de faturamento",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idProcesso": "PRC-NEG-0001",
+      "idArea": "ARE-PMO",
+      "papelRACI": "Responsável",
+      "etapaProcesso": "Condução do Kick Off",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idProcesso": "PRC-NEG-0001",
+      "idArea": "ARE-SD",
+      "papelRACI": "Participante",
+      "etapaProcesso": "Apoio operacional",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idProcesso": "PRC-NEG-0002",
+      "idArea": "ARE-SD",
+      "papelRACI": "Responsável",
+      "etapaProcesso": "Execução do escopo",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0007",
+      "idProcesso": "PRC-NEG-0003",
+      "idArea": "ARE-PMO",
+      "papelRACI": "Responsável",
+      "etapaProcesso": "Encerramento formal",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0008",
+      "idProcesso": "PRC-FIN-0002",
+      "idArea": "ARE-FIN",
+      "papelRACI": "Responsável",
+      "etapaProcesso": "Emissão da fatura",
+      "observacoes": null,
+      "ativo": "Sim"
+    }
+  ],
+  "processoSistema": [
+    {
+      "idRelacao": "REL-0001",
+      "idProcesso": "PRC-FIN-0001",
+      "idSistema": "SIS-0001",
+      "papelSistema": "Origem da oportunidade",
+      "etapaProcesso": "Elaboração de proposta",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idProcesso": "PRC-FIN-0001",
+      "idSistema": "SIS-0002",
+      "papelSistema": "Registro do contrato",
+      "etapaProcesso": "Formalização",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idProcesso": "PRC-NEG-0001",
+      "idSistema": "SIS-0004",
+      "papelSistema": "Abertura do projeto",
+      "etapaProcesso": "Kick Off",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idProcesso": "PRC-NEG-0002",
+      "idSistema": "SIS-0004",
+      "papelSistema": "Acompanhamento",
+      "etapaProcesso": "Execução",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idProcesso": "PRC-NEG-0002",
+      "idSistema": "SIS-0006",
+      "papelSistema": "Registro de chamados",
+      "etapaProcesso": "Execução",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idProcesso": "PRC-NEG-0003",
+      "idSistema": "SIS-0004",
+      "papelSistema": "Encerramento do projeto",
+      "etapaProcesso": "Close Out",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0007",
+      "idProcesso": "PRC-FIN-0002",
+      "idSistema": "SIS-0003",
+      "papelSistema": "Emissão de fatura",
+      "etapaProcesso": "Faturamento",
+      "observacoes": null,
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0008",
+      "idProcesso": "PRC-FIN-0002",
+      "idSistema": "SIS-0002",
+      "papelSistema": "Registro financeiro",
+      "etapaProcesso": "Faturamento",
+      "observacoes": null,
+      "ativo": "Sim"
+    }
+  ],
+  "jornadaConteudo": [
+    {
+      "idRelacao": "REL-0001",
+      "idJornada": "JOR-001",
+      "tipoConteudo": "Conceito",
+      "idConteudo": "BG-FIN-0001",
+      "ordemLeitura": 1,
+      "tituloEtapa": "Data de início do contrato",
+      "motivoLeitura": "Conceito essencial para entender vigência contratual",
+      "tempoEstimadoMinutos": 5,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0002",
+      "idJornada": "JOR-001",
+      "tipoConteudo": "Conceito",
+      "idConteudo": "BG-NEG-0004",
+      "ordemLeitura": 2,
+      "tituloEtapa": "Kick Off",
+      "motivoLeitura": "Marco essencial de início de projeto",
+      "tempoEstimadoMinutos": 5,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0003",
+      "idJornada": "JOR-001",
+      "tipoConteudo": "Processo",
+      "idConteudo": "PRC-FIN-0001",
+      "ordemLeitura": 3,
+      "tituloEtapa": "Formalizar contrato",
+      "motivoLeitura": "Processo essencial do ciclo comercial",
+      "tempoEstimadoMinutos": 10,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0004",
+      "idJornada": "JOR-002",
+      "tipoConteudo": "Conceito",
+      "idConteudo": "BG-PES-0001",
+      "ordemLeitura": 1,
+      "tituloEtapa": "Colaborador ativo",
+      "motivoLeitura": "Conceito relevante para novos colaboradores",
+      "tempoEstimadoMinutos": 5,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0005",
+      "idJornada": "JOR-003",
+      "tipoConteudo": "Conceito",
+      "idConteudo": "BG-CLI-0001",
+      "ordemLeitura": 1,
+      "tituloEtapa": "Data de negócio ganho",
+      "motivoLeitura": "Base do relacionamento comercial",
+      "tempoEstimadoMinutos": 5,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0006",
+      "idJornada": "JOR-003",
+      "tipoConteudo": "Conceito",
+      "idConteudo": "BG-CLI-0002",
+      "ordemLeitura": 2,
+      "tituloEtapa": "Prova de Conceito — POC",
+      "motivoLeitura": "Conceito usado no ciclo comercial",
+      "tempoEstimadoMinutos": 5,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    },
+    {
+      "idRelacao": "REL-0007",
+      "idJornada": "JOR-005",
+      "tipoConteudo": "Processo",
+      "idConteudo": "PRC-NEG-0003",
+      "ordemLeitura": 1,
+      "tituloEtapa": "Realizar Close Out",
+      "motivoLeitura": "Processo relevante para gestores de projeto",
+      "tempoEstimadoMinutos": 10,
+      "obrigatorio": "Sim",
+      "ativo": "Sim"
+    }
+  ]
+}

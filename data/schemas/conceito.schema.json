@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://redbelt.example/schemas/conceito.schema.json",
+  "title": "Conceito do Business Glossary",
+  "type": "object",
+  "required": ["id", "termoOficial", "definicaoOficial", "dominioPrincipal", "status", "versao", "confidencialidade", "publicar"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^BG-[A-Z]{3}-[0-9]{4}$"},
+    "termoOficial": {"type": "string", "minLength": 1},
+    "nomeCurto": {"type": ["string", "null"]},
+    "sigla": {"type": ["string", "null"]},
+    "definicaoOficial": {"type": "string", "minLength": 1},
+    "explicacaoSimplificada": {"type": ["string", "null"]},
+    "contextoUso": {"type": ["string", "null"]},
+    "exemploConcreto": {"type": ["string", "null"]},
+    "contraexemplo": {"type": ["string", "null"]},
+    "dominioPrincipal": {"$ref": "#/$defs/reference"},
+    "categoriaPrincipal": {"anyOf": [{"$ref": "#/$defs/reference"}, {"type": "null"}]},
+    "areaResponsavel": {"anyOf": [{"$ref": "#/$defs/reference"}, {"type": "null"}]},
+    "cargoOwner": {"anyOf": [{"$ref": "#/$defs/reference"}, {"type": "null"}]},
+    "cargoAprovador": {"anyOf": [{"$ref": "#/$defs/reference"}, {"type": "null"}]},
+    "cargoEspecialista": {"anyOf": [{"$ref": "#/$defs/reference"}, {"type": "null"}]},
+    "confidencialidade": {"enum": ["Público", "Interno", "Confidencial", "Restrito"]},
+    "criticidade": {"enum": ["Baixa", "Média", "Alta", "Crítica", null]},
+    "status": {"enum": ["Rascunho", "Em revisão", "Aprovado", "Publicado", "Em revisão periódica", "Obsoleto"]},
+    "versao": {"type": ["string", "number"]},
+    "publicar": {"type": "boolean"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "processosRelacionados": {"type": "array"},
+    "termosRelacionados": {"type": "array"},
+    "jornadas": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "reference": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": {"type": "string"},
+        "nome": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}

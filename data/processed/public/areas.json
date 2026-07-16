@@ -1,0 +1,142 @@
+[
+  {
+    "idArea": "ARE-MKT",
+    "nomeArea": "Marketing",
+    "nomeCurto": "Marketing",
+    "descricao": "Área responsável por geração de demanda e posicionamento de marca.",
+    "cargoLider": "CAR-014",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-COM",
+    "nomeArea": "Comercial",
+    "nomeCurto": "Comercial",
+    "descricao": "Área responsável pelo ciclo de vendas.",
+    "cargoLider": "CAR-001",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-CX",
+    "nomeArea": "Customer Experience",
+    "nomeCurto": "CX",
+    "descricao": "Área responsável pela experiência e satisfação do cliente.",
+    "cargoLider": "CAR-002",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-SD",
+    "nomeArea": "Service Delivery",
+    "nomeCurto": "Service Delivery",
+    "descricao": "Área responsável pela entrega de serviços aos clientes.",
+    "cargoLider": "CAR-003",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-PMO",
+    "nomeArea": "PMO",
+    "nomeCurto": "PMO",
+    "descricao": "Área responsável pela governança de projetos.",
+    "cargoLider": "CAR-004",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-FIN",
+    "nomeArea": "Financeiro",
+    "nomeCurto": "Financeiro",
+    "descricao": "Área responsável pela gestão financeira e faturamento.",
+    "cargoLider": "CAR-005",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-JUR",
+    "nomeArea": "Jurídico",
+    "nomeCurto": "Jurídico",
+    "descricao": "Área responsável pelos aspectos legais e contratuais.",
+    "cargoLider": "CAR-006",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-RH",
+    "nomeArea": "Recursos Humanos",
+    "nomeCurto": "RH",
+    "descricao": "Área responsável pela gestão de pessoas.",
+    "cargoLider": "CAR-007",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-DP",
+    "nomeArea": "Departamento Pessoal",
+    "nomeCurto": "DP",
+    "descricao": "Área responsável pelas rotinas trabalhistas.",
+    "cargoLider": "CAR-008",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-BI",
+    "nomeArea": "Dados e BI",
+    "nomeCurto": "Dados e BI",
+    "descricao": "Área responsável por dados, indicadores e inteligência de negócio.",
+    "cargoLider": "CAR-009",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-PRO",
+    "nomeArea": "Processos",
+    "nomeCurto": "Processos",
+    "descricao": "Área responsável pela governança de processos e pelo Business Glossary.",
+    "cargoLider": "CAR-010",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-TEC",
+    "nomeArea": "Tecnologia",
+    "nomeCurto": "TI",
+    "descricao": "Área responsável pelos sistemas e infraestrutura tecnológica.",
+    "cargoLider": "CAR-011",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-SEG",
+    "nomeArea": "Segurança",
+    "nomeCurto": "Segurança",
+    "descricao": "Área responsável pela segurança da informação.",
+    "cargoLider": "CAR-012",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idArea": "ARE-OPS",
+    "nomeArea": "Operações",
+    "nomeCurto": "Operações",
+    "descricao": "Área responsável pela operação do negócio.",
+    "cargoLider": "CAR-013",
+    "centroCustoReferencia": "A CONFIRMAR",
+    "ativo": "Sim",
+    "observacoes": null
+  }
+]

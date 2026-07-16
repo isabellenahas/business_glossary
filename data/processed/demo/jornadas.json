@@ -1,0 +1,149 @@
+[
+  {
+    "id": "JOR-001",
+    "nome": "Leia primeiro — Essenciais da Redbelt",
+    "descricao": "Conceitos essenciais que todo colaborador deve conhecer.",
+    "publicoAlvo": "Todos os colaboradores",
+    "objetivo": "Nivelar o entendimento básico da empresa.",
+    "ordemExibicao": 1,
+    "ativo": true,
+    "observacoes": null,
+    "itens": [
+      {
+        "tipoConteudo": "Conceito",
+        "conteudoId": "BG-FIN-0001",
+        "ordem": 1,
+        "tituloEtapa": "Data de início do contrato",
+        "motivoLeitura": "Conceito essencial para entender vigência contratual",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 5,
+        "obrigatorio": true,
+        "ativo": true
+      },
+      {
+        "tipoConteudo": "Conceito",
+        "conteudoId": "BG-NEG-0004",
+        "ordem": 2,
+        "tituloEtapa": "Kick Off",
+        "motivoLeitura": "Marco essencial de início de projeto",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 5,
+        "obrigatorio": true,
+        "ativo": true
+      },
+      {
+        "tipoConteudo": "Processo",
+        "conteudoId": "PRC-FIN-0001",
+        "ordem": 3,
+        "tituloEtapa": "Formalizar contrato",
+        "motivoLeitura": "Processo essencial do ciclo comercial",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 10,
+        "obrigatorio": true,
+        "ativo": true
+      }
+    ]
+  },
+  {
+    "id": "JOR-002",
+    "nome": "Sou novo na Redbelt",
+    "descricao": "Jornada de onboarding para novos colaboradores.",
+    "publicoAlvo": "Novos colaboradores",
+    "objetivo": "Acelerar o onboarding.",
+    "ordemExibicao": 2,
+    "ativo": true,
+    "observacoes": null,
+    "itens": [
+      {
+        "tipoConteudo": "Conceito",
+        "conteudoId": "BG-PES-0001",
+        "ordem": 1,
+        "tituloEtapa": "Colaborador ativo",
+        "motivoLeitura": "Conceito relevante para novos colaboradores",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 5,
+        "obrigatorio": true,
+        "ativo": true
+      }
+    ]
+  },
+  {
+    "id": "JOR-003",
+    "nome": "Trabalho com clientes",
+    "descricao": "Conceitos e processos voltados a quem atua com clientes.",
+    "publicoAlvo": "Comercial, CX, Service Delivery",
+    "objetivo": "Padronizar o atendimento ao cliente.",
+    "ordemExibicao": 3,
+    "ativo": true,
+    "observacoes": null,
+    "itens": [
+      {
+        "tipoConteudo": "Conceito",
+        "conteudoId": "BG-CLI-0001",
+        "ordem": 1,
+        "tituloEtapa": "Data de negócio ganho",
+        "motivoLeitura": "Base do relacionamento comercial",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 5,
+        "obrigatorio": true,
+        "ativo": true
+      },
+      {
+        "tipoConteudo": "Conceito",
+        "conteudoId": "BG-CLI-0002",
+        "ordem": 2,
+        "tituloEtapa": "Prova de Conceito — POC",
+        "motivoLeitura": "Conceito usado no ciclo comercial",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 5,
+        "obrigatorio": true,
+        "ativo": true
+      }
+    ]
+  },
+  {
+    "id": "JOR-004",
+    "nome": "Trabalho com tecnologia",
+    "descricao": "Conceitos e processos voltados à área técnica.",
+    "publicoAlvo": "Tecnologia, Segurança, Dados e BI",
+    "objetivo": "Padronizar a linguagem técnica.",
+    "ordemExibicao": 4,
+    "ativo": true,
+    "observacoes": null,
+    "itens": []
+  },
+  {
+    "id": "JOR-005",
+    "nome": "Trabalho com gestão",
+    "descricao": "Conceitos e processos voltados a gestores.",
+    "publicoAlvo": "Gestores e líderes",
+    "objetivo": "Apoiar a tomada de decisão gerencial.",
+    "ordemExibicao": 5,
+    "ativo": true,
+    "observacoes": null,
+    "itens": [
+      {
+        "tipoConteudo": "Processo",
+        "conteudoId": "PRC-NEG-0003",
+        "ordem": 1,
+        "tituloEtapa": "Realizar Close Out",
+        "motivoLeitura": "Processo relevante para gestores de projeto",
+        "descricaoEtapa": null,
+        "tempoEstimadoMinutos": 10,
+        "obrigatorio": true,
+        "ativo": true
+      }
+    ]
+  },
+  {
+    "id": "JOR-006",
+    "nome": "Como contribuir",
+    "descricao": "Orientações sobre como sugerir e revisar conteúdo do BG.",
+    "publicoAlvo": "Todos os colaboradores",
+    "objetivo": "Estimular a contribuição colaborativa.",
+    "ordemExibicao": 6,
+    "ativo": true,
+    "observacoes": null,
+    "itens": []
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "idDominio": "DOM-NEG",
+    "nomeDominio": "Negócio & Estratégia",
+    "descricao": "Conceitos e processos ligados ao direcionamento estratégico e à execução de negócio da empresa.",
+    "objetivo": "Padronizar a linguagem estratégica e de execução de negócio.",
+    "cargoOwner": "CAR-014",
+    "ordemExibicao": 1,
+    "icone": null,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idDominio": "DOM-CLI",
+    "nomeDominio": "Clientes & Relacionamento",
+    "descricao": "Conceitos e processos relacionados ao relacionamento com clientes ao longo do ciclo de vida comercial.",
+    "objetivo": "Padronizar termos usados na jornada do cliente.",
+    "cargoOwner": "CAR-002",
+    "ordemExibicao": 2,
+    "icone": null,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idDominio": "DOM-SEG",
+    "nomeDominio": "Segurança & Operações",
+    "descricao": "Conceitos e processos ligados à segurança da informação e operações do negócio.",
+    "objetivo": "Padronizar a linguagem de segurança e operações.",
+    "cargoOwner": "CAR-012",
+    "ordemExibicao": 3,
+    "icone": null,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idDominio": "DOM-PES",
+    "nomeDominio": "Pessoas & Cultura",
+    "descricao": "Conceitos e processos relacionados à gestão de pessoas e cultura organizacional.",
+    "objetivo": "Padronizar termos de gestão de pessoas.",
+    "cargoOwner": "CAR-007",
+    "ordemExibicao": 4,
+    "icone": null,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idDominio": "DOM-FIN",
+    "nomeDominio": "Financeiro & Contratos",
+    "descricao": "Conceitos e processos relacionados a contratos, faturamento e gestão financeira.",
+    "objetivo": "Padronizar termos financeiros e contratuais.",
+    "cargoOwner": "CAR-005",
+    "ordemExibicao": 5,
+    "icone": null,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idDominio": "DOM-PRO",
+    "nomeDominio": "Processos & Qualidade",
+    "descricao": "Conceitos e processos relacionados à governança, qualidade e melhoria de processos.",
+    "objetivo": "Padronizar a governança de processos.",
+    "cargoOwner": "CAR-010",
+    "ordemExibicao": 6,
+    "icone": null,
+    "ativo": "Sim",
+    "observacoes": null
+  }
+]

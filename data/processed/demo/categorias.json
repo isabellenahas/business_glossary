@@ -1,0 +1,92 @@
+[
+  {
+    "idCategoria": "CAT-CLI-010",
+    "nomeCategoria": "Ciclo Comercial",
+    "idDominioPrincipal": "DOM-CLI",
+    "descricao": "Etapas do funil comercial, da prospecção ao fechamento.",
+    "ordemExibicao": 1,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-CLI-020",
+    "nomeCategoria": "Gestão de Clientes",
+    "idDominioPrincipal": "DOM-CLI",
+    "descricao": "Gestão contínua da carteira e relacionamento com clientes.",
+    "ordemExibicao": 2,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-FIN-010",
+    "nomeCategoria": "Gestão Contratual",
+    "idDominioPrincipal": "DOM-FIN",
+    "descricao": "Elaboração, formalização e gestão de contratos.",
+    "ordemExibicao": 3,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-NEG-010",
+    "nomeCategoria": "Projetos e Serviços",
+    "idDominioPrincipal": "DOM-NEG",
+    "descricao": "Execução de projetos e prestação de serviços.",
+    "ordemExibicao": 4,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-CLI-030",
+    "nomeCategoria": "Experiência do Cliente",
+    "idDominioPrincipal": "DOM-CLI",
+    "descricao": "Indicadores e práticas de experiência do cliente.",
+    "ordemExibicao": 5,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-FIN-020",
+    "nomeCategoria": "Faturamento",
+    "idDominioPrincipal": "DOM-FIN",
+    "descricao": "Processos e regras de faturamento.",
+    "ordemExibicao": 6,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-PES-010",
+    "nomeCategoria": "Gestão de Pessoas",
+    "idDominioPrincipal": "DOM-PES",
+    "descricao": "Ciclo de vida do colaborador na empresa.",
+    "ordemExibicao": 7,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-FIN-030",
+    "nomeCategoria": "Tipos de Contrato",
+    "idDominioPrincipal": "DOM-FIN",
+    "descricao": "Classificação dos tipos de contrato comercial.",
+    "ordemExibicao": 8,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-NEG-020",
+    "nomeCategoria": "Encerramento",
+    "idDominioPrincipal": "DOM-NEG",
+    "descricao": "Encerramento de projetos, serviços e contratos.",
+    "ordemExibicao": 9,
+    "ativo": "Sim",
+    "observacoes": null
+  },
+  {
+    "idCategoria": "CAT-PRO-010",
+    "nomeCategoria": "Governança de Processos",
+    "idDominioPrincipal": "DOM-PRO",
+    "descricao": "Governança, controle e qualidade de processos.",
+    "ordemExibicao": 10,
+    "ativo": "Sim",
+    "observacoes": null
+  }
+]

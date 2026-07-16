@@ -1,0 +1,98 @@
+[
+  {
+    "idSistema": "SIS-0001",
+    "nomeSistema": "CRM",
+    "nomeCurto": "CRM",
+    "descricao": "Sistema de gestão do relacionamento com clientes.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "Comercial",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0002",
+    "nomeSistema": "ERP",
+    "nomeCurto": "ERP",
+    "descricao": "Sistema de gestão empresarial (financeiro, contratos, etc.).",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "Financeiro",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0003",
+    "nomeSistema": "Plataforma de Faturamento",
+    "nomeCurto": "Faturamento",
+    "descricao": "Sistema de emissão e controle de faturamento.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "Financeiro",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0004",
+    "nomeSistema": "Ferramenta de Gestão de Projetos",
+    "nomeCurto": "Gestão de Projetos",
+    "descricao": "Ferramenta de acompanhamento de projetos e serviços.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "PMO",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0005",
+    "nomeSistema": "Portal de RH",
+    "nomeCurto": "Portal RH",
+    "descricao": "Sistema de gestão de pessoas e departamento pessoal.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "RH",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0006",
+    "nomeSistema": "Sistema de Ticketing",
+    "nomeCurto": "Ticketing",
+    "descricao": "Sistema de abertura e acompanhamento de chamados.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "Service Delivery",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0007",
+    "nomeSistema": "Data Warehouse / BI",
+    "nomeCurto": "DW/BI",
+    "descricao": "Ambiente analítico corporativo.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "Dados e BI",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  },
+  {
+    "idSistema": "SIS-0008",
+    "nomeSistema": "SharePoint Corporativo",
+    "nomeCurto": "SharePoint",
+    "descricao": "Repositório de documentos oficiais da empresa.",
+    "categoriaSistema": "Sistema corporativo",
+    "areaResponsavel": "Processos",
+    "statusSistema": "Ativo",
+    "nivelConfidencialidade": "Interno",
+    "ativo": "Sim",
+    "observacoes": "Nome genérico de exemplo"
+  }
+]

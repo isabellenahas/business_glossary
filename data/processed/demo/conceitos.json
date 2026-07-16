@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "BG-FIN-0001",
+    "termoOficial": "Data de início do contrato",
+    "nomeCurto": "Início do Contrato",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que o contrato passa a valer.",
+    "contextoUso": "Usado na gestão contratual e no faturamento.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a data de assinatura.",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-FIN-010",
+      "nome": "Gestão Contratual"
+    },
+    "areaResponsavel": {
+      "id": "ARE-JUR",
+      "nome": "Jurídico"
+    },
+    "cargoOwner": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoAprovador": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-008",
+      "nome": "Analista de Departamento Pessoal"
+    },
+    "fonte": {
+      "descricao": "Time Jurídico (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "início do contrato"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-FIN",
+        "nome": "Financeiro & Contratos",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-JUR",
+        "nome": "Jurídico",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-FIN-0001",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Marca o início da vigência formalizada no processo."
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0002",
+        "nome": "ERP",
+        "campo": "Data_Inicio_Vigencia",
+        "modulo": "Contratos",
+        "tipoRelacao": "Criado no sistema"
+      }
+    ],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [
+      {
+        "id": "BG-FIN-0002",
+        "tipoRelacao": "Relacionado a",
+        "descricao": "Ambos marcam a vigência do mesmo contrato.",
+        "bidirecional": true
+      }
+    ],
+    "jornadas": [
+      "JOR-001"
+    ]
+  },
+  {
+    "id": "BG-FIN-0002",
+    "termoOficial": "Data de término do contrato",
+    "nomeCurto": "Término do Contrato",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que o contrato deixa de valer.",
+    "contextoUso": "Usado na gestão contratual e em renovações.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a data de encerramento operacional do serviço.",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-FIN-010",
+      "nome": "Gestão Contratual"
+    },
+    "areaResponsavel": {
+      "id": "ARE-JUR",
+      "nome": "Jurídico"
+    },
+    "cargoOwner": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoAprovador": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-008",
+      "nome": "Analista de Departamento Pessoal"
+    },
+    "fonte": {
+      "descricao": "Time Jurídico (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "término do contrato"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-FIN",
+        "nome": "Financeiro & Contratos",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-JUR",
+        "nome": "Jurídico",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0002",
+        "nome": "ERP",
+        "campo": "Data_Fim_Vigencia",
+        "modulo": "Contratos",
+        "tipoRelacao": "Criado no sistema"
+      }
+    ],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [],
+    "jornadas": []
+  },
+  {
+    "id": "BG-NEG-0001",
+    "termoOficial": "Data de início do projeto",
+    "nomeCurto": "Início do Projeto",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que o projeto começa a ser executado.",
+    "contextoUso": "Usado pelo PMO para planejamento e acompanhamento.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a data de assinatura do contrato.",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-NEG-010",
+      "nome": "Projetos e Serviços"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoAprovador": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-003",
+      "nome": "Gerente de Service Delivery"
+    },
+    "fonte": {
+      "descricao": "PMO (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "início do projeto"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-NEG",
+        "nome": "Negócio & Estratégia",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-NEG-0001",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 2,
+        "descricao": "Data que referencia o início do projeto."
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0004",
+        "nome": "Ferramenta de Gestão de Projetos",
+        "campo": "Data_Inicio",
+        "modulo": "Projetos",
+        "tipoRelacao": "Criado no sistema"
+      }
+    ],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [],
+    "jornadas": []
+  },
+  {
+    "id": "BG-NEG-0002",
+    "termoOficial": "Data de término do projeto",
+    "nomeCurto": "Término do Projeto",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que o projeto é encerrado.",
+    "contextoUso": "Usado pelo PMO para fechamento e faturamento final.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com o Close Out.",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-NEG-010",
+      "nome": "Projetos e Serviços"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoAprovador": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-003",
+      "nome": "Gerente de Service Delivery"
+    },
+    "fonte": {
+      "descricao": "PMO (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "término do projeto"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-NEG",
+        "nome": "Negócio & Estratégia",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-NEG-0002",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Data que referencia o término da execução."
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0004",
+        "nome": "Ferramenta de Gestão de Projetos",
+        "campo": "Data_Termino",
+        "modulo": "Projetos",
+        "tipoRelacao": "Criado no sistema"
+      }
+    ],
+    "indicadoresRelacionados": [
+      {
+        "id": "IND-NEG-0001",
+        "nome": "Percentual de Projetos Entregues no Prazo",
+        "papel": "Componente da fórmula"
+      }
+    ],
+    "termosRelacionados": [],
+    "jornadas": []
+  },
+  {
+    "id": "BG-FIN-0003",
+    "termoOficial": "Data de faturamento",
+    "nomeCurto": "Data de Faturamento",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que ocorre o evento de faturamento ao cliente.",
+    "contextoUso": "Usado pelo Financeiro para emissão de faturas.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a data de vencimento.",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-FIN-020",
+      "nome": "Faturamento"
+    },
+    "areaResponsavel": {
+      "id": "ARE-FIN",
+      "nome": "Financeiro"
+    },
+    "cargoOwner": {
+      "id": "CAR-005",
+      "nome": "Gerente Financeiro"
+    },
+    "cargoAprovador": {
+      "id": "CAR-005",
+      "nome": "Gerente Financeiro"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-005",
+      "nome": "Gerente Financeiro"
+    },
+    "fonte": {
+      "descricao": "Financeiro (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Alta",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "data de faturamento"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-FIN",
+        "nome": "Financeiro & Contratos",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-FIN",
+        "nome": "Financeiro",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-FIN-0002",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Data que dispara o evento de faturamento."
+      }
+    ],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0003",
+        "nome": "Plataforma de Faturamento",
+        "campo": "Data_Faturamento",
+        "modulo": "Faturamento",
+        "tipoRelacao": "Calculado no sistema"
+      }
+    ],
+    "indicadoresRelacionados": [
+      {
+        "id": "IND-FIN-0001",
+        "nome": "Tempo Médio de Faturamento",
+        "papel": "Componente da fórmula"
+      }
+    ],
+    "termosRelacionados": [],
+    "jornadas": []
+  },
+  {
+    "id": "BG-CLI-0001",
+    "termoOficial": "Data de negócio ganho",
+    "nomeCurto": "Negócio Ganho",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que uma oportunidade comercial é confirmada como venda.",
+    "contextoUso": "Usado no funil comercial.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a data de assinatura do contrato.",
+    "dominioPrincipal": {
+      "id": "DOM-CLI",
+      "nome": "Clientes & Relacionamento"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-CLI-010",
+      "nome": "Ciclo Comercial"
+    },
+    "areaResponsavel": {
+      "id": "ARE-COM",
+      "nome": "Comercial"
+    },
+    "cargoOwner": {
+      "id": "CAR-001",
+      "nome": "Gerente Comercial"
+    },
+    "cargoAprovador": {
+      "id": "CAR-014",
+      "nome": "Diretor Comercial"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-001",
+      "nome": "Gerente Comercial"
+    },
+    "fonte": {
+      "descricao": "Comercial (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "negócio ganho"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-CLI",
+        "nome": "Clientes & Relacionamento",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-COM",
+        "nome": "Comercial",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [],
+    "sistemasRelacionados": [
+      {
+        "id": "SIS-0001",
+        "nome": "CRM",
+        "campo": "Data_Fechamento",
+        "modulo": "Oportunidades",
+        "tipoRelacao": "Criado no sistema"
+      }
+    ],
+    "indicadoresRelacionados": [
+      {
+        "id": "IND-CLI-0001",
+        "nome": "Taxa de Renovação de Contratos",
+        "papel": "Componente da fórmula"
+      }
+    ],
+    "termosRelacionados": [],
+    "jornadas": [
+      "JOR-003"
+    ]
+  },
+  {
+    "id": "BG-NEG-0003",
+    "termoOficial": "Data de close out",
+    "nomeCurto": "Data de Close Out",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Data em que o encerramento formal do projeto/serviço é registrado.",
+    "contextoUso": "Usado no encerramento de projetos.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a data de término do projeto.",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-NEG-020",
+      "nome": "Encerramento"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoAprovador": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-003",
+      "nome": "Gerente de Service Delivery"
+    },
+    "fonte": {
+      "descricao": "PMO (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "data de close out"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-NEG",
+        "nome": "Negócio & Estratégia",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [],
+    "jornadas": []
+  },
+  {
+    "id": "BG-NEG-0004",
+    "termoOficial": "Kick Off",
+    "nomeCurto": "Kick Off",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Reunião ou marco de início formal de um projeto.",
+    "contextoUso": "Marca o início da execução do projeto.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com a assinatura do contrato.",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-NEG-010",
+      "nome": "Projetos e Serviços"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoAprovador": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-003",
+      "nome": "Gerente de Service Delivery"
+    },
+    "fonte": {
+      "descricao": "PMO (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Baixa",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "kick off"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-NEG",
+        "nome": "Negócio & Estratégia",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-NEG-0001",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Marco de abertura formal do projeto."
+      }
+    ],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [
+      {
+        "id": "BG-NEG-0001",
+        "tipoRelacao": "Relacionado a",
+        "descricao": "Kick Off ocorre no início do projeto.",
+        "bidirecional": true
+      }
+    ],
+    "jornadas": [
+      "JOR-001"
+    ]
+  },
+  {
+    "id": "BG-NEG-0005",
+    "termoOficial": "Close Out",
+    "nomeCurto": "Close Out",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Marco formal de encerramento de um projeto ou serviço.",
+    "contextoUso": "Marca o fim da execução do projeto.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com o cancelamento de contrato.",
+    "dominioPrincipal": {
+      "id": "DOM-NEG",
+      "nome": "Negócio & Estratégia"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-NEG-020",
+      "nome": "Encerramento"
+    },
+    "areaResponsavel": {
+      "id": "ARE-PMO",
+      "nome": "PMO"
+    },
+    "cargoOwner": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoAprovador": {
+      "id": "CAR-004",
+      "nome": "Coordenador de PMO"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-003",
+      "nome": "Gerente de Service Delivery"
+    },
+    "fonte": {
+      "descricao": "PMO (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Baixa",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "close out"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-NEG",
+        "nome": "Negócio & Estratégia",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-PMO",
+        "nome": "PMO",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-NEG-0003",
+        "tipoUso": "Evento",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 1,
+        "descricao": "Marco de encerramento formal do projeto."
+      }
+    ],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [
+      {
+        "id": "BG-NEG-0002",
+        "tipoRelacao": "Relacionado a",
+        "descricao": "Close Out ocorre no término do projeto.",
+        "bidirecional": true
+      },
+      {
+        "id": "BG-NEG-0003",
+        "tipoRelacao": "Não confundir com",
+        "descricao": "Close Out é o marco; Data de close out é a data em si.",
+        "bidirecional": false
+      }
+    ],
+    "jornadas": []
+  },
+  {
+    "id": "BG-FIN-0004",
+    "termoOficial": "Contrato recorrente",
+    "nomeCurto": "Contrato Recorrente",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Contrato com faturamento em ciclos regulares.",
+    "contextoUso": "Usado na classificação de contratos.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com contrato pontual.",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-FIN-030",
+      "nome": "Tipos de Contrato"
+    },
+    "areaResponsavel": {
+      "id": "ARE-JUR",
+      "nome": "Jurídico"
+    },
+    "cargoOwner": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoAprovador": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-005",
+      "nome": "Gerente Financeiro"
+    },
+    "fonte": {
+      "descricao": "Jurídico/Financeiro (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "contrato recorrente"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-FIN",
+        "nome": "Financeiro & Contratos",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-JUR",
+        "nome": "Jurídico",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-FIN-0001",
+        "tipoUso": "Regra",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 2,
+        "descricao": "Define o tipo de faturamento a ser configurado."
+      }
+    ],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [
+      {
+        "id": "IND-CLI-0001",
+        "nome": "Taxa de Renovação de Contratos",
+        "papel": "Dimensão"
+      }
+    ],
+    "termosRelacionados": [
+      {
+        "id": "BG-FIN-0005",
+        "tipoRelacao": "Não confundir com",
+        "descricao": "São tipos de contrato mutuamente distintos.",
+        "bidirecional": false
+      }
+    ],
+    "jornadas": []
+  },
+  {
+    "id": "BG-FIN-0005",
+    "termoOficial": "Contrato pontual",
+    "nomeCurto": "Contrato Pontual",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Contrato de escopo fechado e faturamento único ou por marco.",
+    "contextoUso": "Usado na classificação de contratos.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com contrato recorrente.",
+    "dominioPrincipal": {
+      "id": "DOM-FIN",
+      "nome": "Financeiro & Contratos"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-FIN-030",
+      "nome": "Tipos de Contrato"
+    },
+    "areaResponsavel": {
+      "id": "ARE-JUR",
+      "nome": "Jurídico"
+    },
+    "cargoOwner": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoAprovador": {
+      "id": "CAR-006",
+      "nome": "Gerente Jurídico"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-005",
+      "nome": "Gerente Financeiro"
+    },
+    "fonte": {
+      "descricao": "Jurídico/Financeiro (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "contrato pontual"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-FIN",
+        "nome": "Financeiro & Contratos",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-JUR",
+        "nome": "Jurídico",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-FIN-0001",
+        "tipoUso": "Regra",
+        "obrigatoriedade": "Obrigatório",
+        "ordem": 3,
+        "descricao": "Define o tipo de faturamento a ser configurado."
+      }
+    ],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [],
+    "jornadas": []
+  },
+  {
+    "id": "BG-CLI-0002",
+    "termoOficial": "Prova de Conceito — POC",
+    "nomeCurto": "POC",
+    "sigla": "POC",
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Demonstração prática e limitada de uma solução antes da contratação plena.",
+    "contextoUso": "Usado no ciclo comercial.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não confundir com um projeto contratado.",
+    "dominioPrincipal": {
+      "id": "DOM-CLI",
+      "nome": "Clientes & Relacionamento"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-CLI-010",
+      "nome": "Ciclo Comercial"
+    },
+    "areaResponsavel": {
+      "id": "ARE-COM",
+      "nome": "Comercial"
+    },
+    "cargoOwner": {
+      "id": "CAR-001",
+      "nome": "Gerente Comercial"
+    },
+    "cargoAprovador": {
+      "id": "CAR-014",
+      "nome": "Diretor Comercial"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-001",
+      "nome": "Gerente Comercial"
+    },
+    "fonte": {
+      "descricao": "Comercial (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Média",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "poc"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-CLI",
+        "nome": "Clientes & Relacionamento",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-COM",
+        "nome": "Comercial",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [
+      {
+        "id": "PRC-FIN-0001",
+        "tipoUso": "Referência",
+        "obrigatoriedade": "Opcional",
+        "ordem": 4,
+        "descricao": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt — POC pode anteceder a formalização."
+      }
+    ],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [
+      {
+        "id": "BG-CLI-0001",
+        "tipoRelacao": "Depende de",
+        "descricao": "A POC pode anteceder o negócio ganho.",
+        "bidirecional": false
+      }
+    ],
+    "jornadas": [
+      "JOR-003"
+    ]
+  },
+  {
+    "id": "BG-PES-0001",
+    "termoOficial": "Colaborador ativo",
+    "nomeCurto": "Colaborador Ativo",
+    "sigla": null,
+    "definicaoOficial": "A CONFIRMAR",
+    "explicacaoSimplificada": "Colaborador com vínculo vigente na empresa.",
+    "contextoUso": "Usado em relatórios de RH e Departamento Pessoal.",
+    "exemploConcreto": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "contraexemplo": "Não inclui colaboradores desligados ou afastados sem retorno definido.",
+    "dominioPrincipal": {
+      "id": "DOM-PES",
+      "nome": "Pessoas & Cultura"
+    },
+    "categoriaPrincipal": {
+      "id": "CAT-PES-010",
+      "nome": "Gestão de Pessoas"
+    },
+    "areaResponsavel": {
+      "id": "ARE-RH",
+      "nome": "Recursos Humanos"
+    },
+    "cargoOwner": {
+      "id": "CAR-007",
+      "nome": "Gerente de RH"
+    },
+    "cargoAprovador": {
+      "id": "CAR-007",
+      "nome": "Gerente de RH"
+    },
+    "cargoEspecialista": {
+      "id": "CAR-008",
+      "nome": "Analista de Departamento Pessoal"
+    },
+    "fonte": {
+      "descricao": "RH (a confirmar)",
+      "link": null
+    },
+    "confidencialidade": "Interno",
+    "criticidade": "Baixa",
+    "status": "Publicado",
+    "versao": "1.0",
+    "dataCriacao": "16/07/2026",
+    "dataUltimaRevisao": "16/07/2026",
+    "autorCadastro": "Time Processos/BI",
+    "observacoes": "EXEMPLO FICTÍCIO — não representa definição oficial da Redbelt",
+    "tags": [
+      "colaborador ativo"
+    ],
+    "nomesAnteriores": [],
+    "obsolescencia": {
+      "substitutoId": null,
+      "motivo": null,
+      "data": null
+    },
+    "publicar": true,
+    "completude": 1,
+    "alertasQualidade": [
+      "PUBLICAÇÃO INCOMPATÍVEL COM CONFIDENCIALIDADE"
+    ],
+    "dataAtualizacaoRegistro": "16/07/2026",
+    "dominiosRelacionados": [
+      {
+        "id": "DOM-PES",
+        "nome": "Pessoas & Cultura",
+        "tipoVinculo": "Principal",
+        "ordem": 1
+      }
+    ],
+    "areasRelacionadas": [
+      {
+        "id": "ARE-RH",
+        "nome": "Recursos Humanos",
+        "papel": "Responsável pela definição",
+        "intensidadeUso": "Alta"
+      }
+    ],
+    "processosRelacionados": [],
+    "sistemasRelacionados": [],
+    "indicadoresRelacionados": [],
+    "termosRelacionados": [],
+    "jornadas": [
+      "JOR-002"
+    ]
+  }
+]

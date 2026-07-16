@@ -1,0 +1,208 @@
+[
+  {
+    "id": "BG-FIN-0001",
+    "tipo": "conceito",
+    "titulo": "Data de início do contrato",
+    "sigla": null,
+    "descricao": "Data em que o contrato passa a valer.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [
+      "início do contrato"
+    ],
+    "url": "conceito.html?id=BG-FIN-0001"
+  },
+  {
+    "id": "BG-FIN-0002",
+    "tipo": "conceito",
+    "titulo": "Data de término do contrato",
+    "sigla": null,
+    "descricao": "Data em que o contrato deixa de valer.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [
+      "término do contrato"
+    ],
+    "url": "conceito.html?id=BG-FIN-0002"
+  },
+  {
+    "id": "BG-NEG-0001",
+    "tipo": "conceito",
+    "titulo": "Data de início do projeto",
+    "sigla": null,
+    "descricao": "Data em que o projeto começa a ser executado.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [
+      "início do projeto"
+    ],
+    "url": "conceito.html?id=BG-NEG-0001"
+  },
+  {
+    "id": "BG-NEG-0002",
+    "tipo": "conceito",
+    "titulo": "Data de término do projeto",
+    "sigla": null,
+    "descricao": "Data em que o projeto é encerrado.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [
+      "término do projeto"
+    ],
+    "url": "conceito.html?id=BG-NEG-0002"
+  },
+  {
+    "id": "BG-FIN-0003",
+    "tipo": "conceito",
+    "titulo": "Data de faturamento",
+    "sigla": null,
+    "descricao": "Data em que ocorre o evento de faturamento ao cliente.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [
+      "data de faturamento"
+    ],
+    "url": "conceito.html?id=BG-FIN-0003"
+  },
+  {
+    "id": "BG-CLI-0001",
+    "tipo": "conceito",
+    "titulo": "Data de negócio ganho",
+    "sigla": null,
+    "descricao": "Data em que uma oportunidade comercial é confirmada como venda.",
+    "dominio": "Clientes & Relacionamento",
+    "tags": [
+      "negócio ganho"
+    ],
+    "url": "conceito.html?id=BG-CLI-0001"
+  },
+  {
+    "id": "BG-NEG-0003",
+    "tipo": "conceito",
+    "titulo": "Data de close out",
+    "sigla": null,
+    "descricao": "Data em que o encerramento formal do projeto/serviço é registrado.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [
+      "data de close out"
+    ],
+    "url": "conceito.html?id=BG-NEG-0003"
+  },
+  {
+    "id": "BG-NEG-0004",
+    "tipo": "conceito",
+    "titulo": "Kick Off",
+    "sigla": null,
+    "descricao": "Reunião ou marco de início formal de um projeto.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [
+      "kick off"
+    ],
+    "url": "conceito.html?id=BG-NEG-0004"
+  },
+  {
+    "id": "BG-NEG-0005",
+    "tipo": "conceito",
+    "titulo": "Close Out",
+    "sigla": null,
+    "descricao": "Marco formal de encerramento de um projeto ou serviço.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [
+      "close out"
+    ],
+    "url": "conceito.html?id=BG-NEG-0005"
+  },
+  {
+    "id": "BG-FIN-0004",
+    "tipo": "conceito",
+    "titulo": "Contrato recorrente",
+    "sigla": null,
+    "descricao": "Contrato com faturamento em ciclos regulares.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [
+      "contrato recorrente"
+    ],
+    "url": "conceito.html?id=BG-FIN-0004"
+  },
+  {
+    "id": "BG-FIN-0005",
+    "tipo": "conceito",
+    "titulo": "Contrato pontual",
+    "sigla": null,
+    "descricao": "Contrato de escopo fechado e faturamento único ou por marco.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [
+      "contrato pontual"
+    ],
+    "url": "conceito.html?id=BG-FIN-0005"
+  },
+  {
+    "id": "BG-CLI-0002",
+    "tipo": "conceito",
+    "titulo": "Prova de Conceito — POC",
+    "sigla": "POC",
+    "descricao": "Demonstração prática e limitada de uma solução antes da contratação plena.",
+    "dominio": "Clientes & Relacionamento",
+    "tags": [
+      "poc"
+    ],
+    "url": "conceito.html?id=BG-CLI-0002"
+  },
+  {
+    "id": "BG-PES-0001",
+    "tipo": "conceito",
+    "titulo": "Colaborador ativo",
+    "sigla": null,
+    "descricao": "Colaborador com vínculo vigente na empresa.",
+    "dominio": "Pessoas & Cultura",
+    "tags": [
+      "colaborador ativo"
+    ],
+    "url": "conceito.html?id=BG-PES-0001"
+  },
+  {
+    "id": "PRC-FIN-0001",
+    "tipo": "processo",
+    "titulo": "Formalizar contrato",
+    "sigla": null,
+    "descricao": "Garantir a formalização jurídica e comercial do contrato com o cliente.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [],
+    "url": "processo.html?id=PRC-FIN-0001"
+  },
+  {
+    "id": "PRC-NEG-0001",
+    "tipo": "processo",
+    "titulo": "Realizar Kick Off de projeto",
+    "sigla": null,
+    "descricao": "Iniciar formalmente o projeto alinhando expectativas e escopo.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [],
+    "url": "processo.html?id=PRC-NEG-0001"
+  },
+  {
+    "id": "PRC-NEG-0002",
+    "tipo": "processo",
+    "titulo": "Executar projeto pontual",
+    "sigla": null,
+    "descricao": "Executar o escopo definido de um projeto de natureza pontual.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [],
+    "url": "processo.html?id=PRC-NEG-0002"
+  },
+  {
+    "id": "PRC-NEG-0003",
+    "tipo": "processo",
+    "titulo": "Realizar Close Out",
+    "sigla": null,
+    "descricao": "Encerrar formalmente o projeto ou serviço prestado.",
+    "dominio": "Negócio & Estratégia",
+    "tags": [],
+    "url": "processo.html?id=PRC-NEG-0003"
+  },
+  {
+    "id": "PRC-FIN-0002",
+    "tipo": "processo",
+    "titulo": "Realizar faturamento",
+    "sigla": null,
+    "descricao": "Emitir e controlar o faturamento dos serviços/produtos contratados.",
+    "dominio": "Financeiro & Contratos",
+    "tags": [],
+    "url": "processo.html?id=PRC-FIN-0002"
+  }
+]
